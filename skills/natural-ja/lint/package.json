@@ -1,0 +1,16 @@
+{
+  "name": "natural-ja-lint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "natural-ja スキルの機械の点検（textlint）。記号と誇張と AI が多用する語と、自社の呼び名の辞書を見つける",
+  "scripts": {
+    "gen-dict": "node gen-dict.js",
+    "lint": "textlint"
+  },
+  "dependencies": {
+    "@textlint-ja/textlint-rule-preset-ai-writing": "^1.7.0",
+    "kuromojin": "^3.0.1",
+    "textlint": "^15.8.0",
+    "textlint-rule-preset-ai-words-ja": "^1.2.1"
+  }
+}
