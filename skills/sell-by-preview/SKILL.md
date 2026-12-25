@@ -5,7 +5,7 @@ description: 新しい事業・商品を「払う前に相手の成果を見せ�
 
 # 先に見せて、相手が自分で買える形を作る（LP から SNS まで）
 
-出どころ: Northerns の Localize Japan（海外のインディーゲームのストアページとゲーム内の文章の日本語化。 https://localize.northerns.dev ）を、2026年12月に Claude が中心になって2日半で立ち上げた流れ。うまくいった流れを型にした。
+出どころ: Northerns の Localize Japan（海外のインディーゲームのストアページとゲーム内の文章の日本語化。 https://localize.northerns.dev ）を、2026年12月に Claude が中心になって1日半ほどで立ち上げた流れ。うまくいった流れを型にした。
 
 ## まず、この型が効く事業か確かめる
 4つのうち3つ以上そろわなければ使わない。
